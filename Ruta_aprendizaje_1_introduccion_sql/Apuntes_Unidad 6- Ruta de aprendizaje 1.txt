@@ -1,0 +1,30 @@
+Unidad 6: Persistencia de datos
+--------Apuntes-Ruta de aprendizaje 1: Introduccion a SQL-------
+Una base de datos relacional funciona de la misma manera.
+
+Las tablas definen agrupaciones de datos de alto nivel que quieres representar, como alumnos y profesores.
+Las columnas definen los datos que contiene cada fila de la tabla.
+Las filas contienen los datos en sí que constan de valores para cada columna de la tabla.
+La estructura de una base de datos relacional también refleja lo que ya sabes sobre clases y objetos en Kotlin.
+
+Las clases, como las tablas, modelan los datos que deseas representar en tu app.
+Como las columnas, las propiedades definen los datos específicos que debe contener cada instancia de la clase.
+Los objetos, como las filas, son los datos reales. Los objetos contienen valores para cada propiedad definida en la clase, al igual que las filas contienen valores para cada columna definida en la tabla de datos.
+Así como una hoja de cálculo puede contener varias hojas y una app puede contener varias clases, una base de datos puede contener varias tablas. Una base de datos se denomina base de datos relacional cuando puede modelar relaciones entre tablas. Por ejemplo, un estudiante de posgrado puede tener un solo profesor como asesor de doctorado, mientras que ese profesor es el asesor de doctorado de varios alumnos.
+
+¿Qué es SQLite?
+SQLite es una base de datos relacional de uso general. Específicamente, SQLite hace referencia a una biblioteca C liviana para la administración de bases de datos relacionales con el lenguaje de consulta estructurado, conocida como SQL, que a veces se pronuncia "sícuel".
+
+
+Instrucción SELECT de SQL
+Una instrucción de SQL, a veces llamada consulta, se usa para leer o manipular una base de datos.
+
+Leerás datos de una base de datos SQLite con una instrucción SELECT. Una instrucción SELECT simple consta de la palabra clave SELECT, seguida del nombre de la columna, seguida de la palabra clave FROM y, luego, el nombre de la tabla. Cada instrucción de SQL finaliza con un punto y coma (;).
+
+Algunos ejemplos de funciones de agregación de SQL son los siguientes:
+
+COUNT(): Muestra la cantidad total de filas que coinciden con la consulta.
+SUM(): Muestra la suma de los valores de todas las filas de la columna seleccionada.
+AVG(): Muestra el valor medio (promedio) de todos los valores de la columna seleccionada.
+MIN(): Muestra el valor más pequeño en la columna seleccionada.
+MAX(): Muestra el valor más grande de la columna seleccionada.

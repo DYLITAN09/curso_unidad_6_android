@@ -1,0 +1,42 @@
+Unidad 6: Persistencia de datos
+--------Apuntes-Ruta de aprendizaje 3: Cómo almacenar datos y acceder a ellos mediante claves con DataStore-------
+
+
+¿Qué es DataStore?
+
+DataStore es la solución moderna de Android para el almacenamiento de datos pequeños y simples, pensada como reemplazo de SharedPreferences.
+Está construida sobre Kotlin coroutines y Flow, lo que la hace segura frente a problemas de concurrencia, más eficiente y fácil de usar en programación reactiva.
+
+Tipos de DataStore
+
+Preferences DataStore
+
+Guarda pares clave-valor, similar a SharedPreferences.
+
+No requiere un esquema fijo.
+
+Es útil para configuraciones simples, como guardar un modo oscuro activado o desactivado.
+
+Proto DataStore
+
+Almacena objetos definidos mediante un esquema en Protocol Buffers (archivos .proto).
+
+Ofrece un modelo de datos estructurado y con tipado fuerte.
+
+Es útil para guardar configuraciones más complejas, como los datos de perfil de un usuario.
+
+Ventajas de DataStore frente a SharedPreferences
+
+Está diseñado para ser asíncrono y seguro frente a concurrencia.
+
+Utiliza Flow, lo que permite escuchar cambios en tiempo real.
+
+Es más eficiente en lectura y escritura.
+
+Ofrece soporte para datos estructurados cuando se usa Proto DataStore.
+
+Uso recomendado
+
+Utilizar Preferences DataStore cuando solo se requiera almacenar datos simples en pares clave-valor.
+
+Utilizar Proto DataStore cuando se necesiten datos estructurados y con validación de tipos.
